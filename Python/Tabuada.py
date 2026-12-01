@@ -10,3 +10,4 @@ t= n * 8
 t= n * 9
 t= n * 10
 
+print('A tabuada do número {} é:'.format(n))
